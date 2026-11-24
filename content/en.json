@@ -1,0 +1,126 @@
+{
+ "lang": "en",
+ "dir": "ltr",
+ "langName": "English",
+ "ui": {
+  "skip": "Skip to content",
+  "sample": "Prototype with sample content. No text or number on this page is an IPCC finding.",
+  "nav": "Sections",
+  "statements": "Headline statements",
+  "figures": "Figures",
+  "chapters": "Chapters",
+  "cite": "How to cite",
+  "language": "Language",
+  "readSummary": "Read the summary",
+  "larger": "View larger",
+  "close": "Close",
+  "data": "Show the numbers",
+  "svg": "Download image (SVG)",
+  "csv": "Download data (CSV)",
+  "link": "Link to this statement",
+  "copied": "Link copied",
+  "pdf": "PDF",
+  "updated": "Content last edited",
+  "onlyEn": "Chapter files are in English."
+ },
+ "title": "Special Report on Climate Change and Cities",
+ "kicker": "Sample report microsite",
+ "lead": "One template, filled with placeholder text, to show how a report page would read on a phone, in print and with a screen reader.",
+ "updated": "2026-11-24",
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A: observed changes",
+   "statements": [
+    {
+     "id": "A.1",
+     "text": "The first headline statement sits here, in the words the Panel approved.",
+     "confidence": "high confidence"
+    },
+    {
+     "id": "A.2",
+     "text": "A longer statement wraps onto several lines. Each one keeps its own number and its own address, so a journalist can link straight to it.",
+     "confidence": "medium confidence"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Section B: future change and risk",
+   "statements": [
+    {
+     "id": "B.1",
+     "text": "Calibrated language stays in italics, as readers of IPCC reports expect.",
+     "confidence": "very high confidence"
+    },
+    {
+     "id": "B.2",
+     "text": "Where a statement carries no calibrated term, none is shown.",
+     "confidence": ""
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "F.1",
+   "type": "bars",
+   "title": "Figure 1. Sample bars by region",
+   "desc": "Bar chart of four made-up values. Region 1 is 12, Region 2 is 19, Region 3 is 7 and Region 4 is 15.",
+   "unit": "units",
+   "labels": [
+    "Region 1",
+    "Region 2",
+    "Region 3",
+    "Region 4"
+   ],
+   "values": [
+    12,
+    19,
+    7,
+    15
+   ]
+  },
+  {
+   "id": "F.2",
+   "type": "line",
+   "title": "Figure 2. Sample line over time",
+   "desc": "Line chart of six made-up values that rise from 4 in 2000 to 14 in 2050, with a small dip in 2020.",
+   "unit": "units",
+   "labels": [
+    "2000",
+    "2010",
+    "2020",
+    "2030",
+    "2040",
+    "2050"
+   ],
+   "values": [
+    4,
+    7,
+    6,
+    9,
+    12,
+    14
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "1",
+   "Framing",
+   "Sample chapter"
+  ],
+  [
+   "2",
+   "Cities in a changing climate",
+   "Sample chapter"
+  ],
+  [
+   "3",
+   "Options and solutions",
+   "Sample chapter"
+  ]
+ ],
+ "citation": "Sample citation. The approved citation text goes here, with a DOI."
+}

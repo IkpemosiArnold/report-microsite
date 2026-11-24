@@ -1,0 +1,126 @@
+{
+ "lang": "fr",
+ "dir": "ltr",
+ "langName": "Français",
+ "ui": {
+  "skip": "Aller au contenu",
+  "sample": "Prototype avec un contenu fictif. Aucun texte ni chiffre de cette page n’est une conclusion du GIEC.",
+  "nav": "Rubriques",
+  "statements": "Messages principaux",
+  "figures": "Figures",
+  "chapters": "Chapitres",
+  "cite": "Comment citer",
+  "language": "Langue",
+  "readSummary": "Lire le résumé",
+  "larger": "Agrandir",
+  "close": "Fermer",
+  "data": "Afficher les données",
+  "svg": "Télécharger l’image (SVG)",
+  "csv": "Télécharger les données (CSV)",
+  "link": "Lien vers ce message",
+  "copied": "Lien copié",
+  "pdf": "PDF",
+  "updated": "Dernière modification du contenu",
+  "onlyEn": "Les fichiers des chapitres sont en anglais."
+ },
+ "title": "Rapport spécial sur les changements climatiques et les villes",
+ "kicker": "Exemple de microsite de rapport",
+ "lead": "Un modèle unique, rempli de texte provisoire, pour montrer la lecture sur téléphone, à l’impression et avec un lecteur d’écran.",
+ "updated": "2026-11-24",
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A : changements observés",
+   "statements": [
+    {
+     "id": "A.1",
+     "text": "Le premier message principal se place ici, dans les mots approuvés par le Groupe.",
+     "confidence": "degré de confiance élevé"
+    },
+    {
+     "id": "A.2",
+     "text": "Un message plus long occupe plusieurs lignes. Chacun garde son numéro et sa propre adresse, pour qu’un journaliste puisse créer un lien direct.",
+     "confidence": "degré de confiance moyen"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Section B : évolutions et risques futurs",
+   "statements": [
+    {
+     "id": "B.1",
+     "text": "Le langage calibré reste en italique, comme l’attendent les lecteurs.",
+     "confidence": "degré de confiance très élevé"
+    },
+    {
+     "id": "B.2",
+     "text": "Sans terme calibré, rien n’est affiché.",
+     "confidence": ""
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "F.1",
+   "type": "bars",
+   "title": "Figure 1. Exemple de barres par région",
+   "desc": "Diagramme à barres de quatre valeurs fictives : région 1, 12 ; région 2, 19 ; région 3, 7 ; région 4, 15.",
+   "unit": "unités",
+   "labels": [
+    "Région 1",
+    "Région 2",
+    "Région 3",
+    "Région 4"
+   ],
+   "values": [
+    12,
+    19,
+    7,
+    15
+   ]
+  },
+  {
+   "id": "F.2",
+   "type": "line",
+   "title": "Figure 2. Exemple de courbe dans le temps",
+   "desc": "Courbe de six valeurs fictives, de 4 en 2000 à 14 en 2050, avec un léger recul en 2020.",
+   "unit": "unités",
+   "labels": [
+    "2000",
+    "2010",
+    "2020",
+    "2030",
+    "2040",
+    "2050"
+   ],
+   "values": [
+    4,
+    7,
+    6,
+    9,
+    12,
+    14
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "1",
+   "Cadrage",
+   "Chapitre fictif"
+  ],
+  [
+   "2",
+   "Les villes dans un climat qui change",
+   "Chapitre fictif"
+  ],
+  [
+   "3",
+   "Options et solutions",
+   "Chapitre fictif"
+  ]
+ ],
+ "citation": "Exemple de citation. Le texte approuvé et le DOI viennent ici."
+}

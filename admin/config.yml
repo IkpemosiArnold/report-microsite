@@ -1,0 +1,9 @@
+# Sample editor set-up (Decap or Sveltia CMS). Staff edit in a form; saving opens a change that a second person approves.
+backend: { name: gitlab, repo: ipcc/ar7-microsites, branch: main }
+publish_mode: editorial_workflow
+media_folder: src/files
+collections:
+  - name: report
+    label: Report page
+    files:
+      - { name: en, label: English, file: content/en.json, fields: [ {label: Title, name: title, widget: string}, {label: Lead, name: lead, widget: text}, {label: Sections, name: sections, widget: list, fields: [ {label: Title, name: title, widget: string}, {label: Statements, name: statements, widget: list, fields: [ {label: Number, name: id, widget: string}, {label: Text, name: text, widget: text}, {label: Calibrated term, name: confidence, widget: string, required: false} ]} ]}, {label: Figures, name: figures, widget: list, fields: [ {label: Title, name: title, widget: string}, {label: Alt text, name: desc, widget: text, pattern: ['.{30,}', 'Write at least 30 characters']} ]} ] }
